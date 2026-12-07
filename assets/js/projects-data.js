@@ -1,0 +1,38 @@
+/* One record per project. Lower `order` = earlier in "Default" sorting.
+   featured -> homepage; visible:false hides it everywhere.
+   Leave githubUrl / deploymentUrl "" to hide the button. */
+const projectsData = [
+  { id: "secure-chat-rsa", title: "Secure Client-Server Chat Application with RSA Encryption",
+    description: "Developed a secure client-server application supporting encrypted message and file transfer.",
+    bullets: ["Built a multithreaded client-server system using TCP sockets for concurrent communication.", "Implemented chunk-based file transfer over a dedicated TCP channel for handling large files.", "Integrated RSA encryption for secure key exchange and confidential data transmission."],
+    technologies: ["Python", "Socket Programming", "TCP/IP", "RSA Encryption", "Multithreading"],
+    categories: ["Software Development", "Networking", "Cybersecurity"], githubUrl: "", deploymentUrl: "", image: "", featured: true, visible: true, order: 1 },
+  { id: "campus-security", title: "Campus Security Management System",
+    description: "Developed a Python application for managing campus security and student activity data.",
+    bullets: ["Built GUI-based modules for campus security data management.", "Implemented MySQL storage for student and security records.", "Managed check-in/out logs, accident history, and personnel tracking."],
+    technologies: ["Python", "MySQL"], categories: ["Software Development", "Database Applications"], githubUrl: "", deploymentUrl: "", image: "", featured: true, visible: true, order: 2 },
+  { id: "simplex-solver", title: "Linear Programming Solver using Simplex Method",
+    description: "Developed a Python-based tool to solve linear programming problems using Simplex.",
+    bullets: ["Implemented the Simplex method with infeasibility and unboundedness handling.", "Developed step-by-step solution tables for optimization problems.", "Created an interface to display the solving process interactively."],
+    technologies: ["Python"], categories: ["Software Development", "Optimization", "Algorithms"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 3 },
+  { id: "ecommerce-vendor", title: "E-Commerce Order Vendor Management System",
+    description: "Developed a Python application for managing vendors, products, and customer orders.",
+    bullets: ["Designed modules for vendor registration, product catalog management, and order processing.", "Implemented MySQL tables for users, products, orders, and transactions.", "Built order placement, cancellation, stock management, sales history, and role-based access for customers, vendors, and administrators."],
+    technologies: ["Python", "MySQL"], categories: ["Software Development", "Database Applications", "E-Commerce"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 4 },
+  { id: "sequential-phase-feed", title: "Compact Wideband Sequential-Phase Feed for Sequentially Rotated Antenna Arrays",
+    description: "Designed and simulated a compact wideband sequential-phase feed network using CST Studio Suite.",
+    bullets: ["Designed a compact wideband sequential-phase feed for sequentially rotated antenna arrays.", "Used a phase-optimized feed network to achieve wide impedance bandwidth and improved circular polarization.", "Validated performance using full-wave EM simulations, including S-parameters, radiation pattern, and axial ratio."],
+    technologies: ["CST Studio Suite"], categories: ["Electrical Engineering", "Antenna Design", "Electromagnetic Simulation"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 5 },
+  { id: "transformer-maintenance", title: "Preventive Maintenance and Fault Diagnosis of Power Transformers",
+    description: "Developed and implemented a condition-based maintenance and fault diagnosis framework.",
+    bullets: ["Performed insulation resistance, winding resistance, oil BDV, and temperature monitoring tests.", "Analyzed overheating, insulation degradation, moisture ingress, and winding faults to identify early warning signs.", "Studied and interpreted Dissolved Gas Analysis (DGA) results for fault diagnosis and condition monitoring."],
+    technologies: ["Transformer Oil BDV Test Kit", "Insulation Resistance (IR) Tester", "Winding Resistance Tester"], categories: ["Electrical Engineering", "Power Systems", "Maintenance and Diagnostics"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 6 },
+  { id: "ipt-ev-charging", title: "An Efficient Inductive Power Transfer Topology for Electric Vehicle Battery Charging",
+    description: "Developed and tested a simulation and prototype system for wireless EV battery charging.",
+    bullets: ["Simulated an IPT system in MATLAB/Simulink under different operating conditions.", "Built a lab-scale prototype to validate simulation results and assess real-world feasibility.", "Tested power transfer efficiency, thermal performance, and behavior under varying loads."],
+    technologies: ["MATLAB", "MATLAB/Simulink", "Python", "Jupyter Notebook"], categories: ["Electrical Engineering", "Electric Vehicles", "Wireless Power Transfer", "Simulation"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 7 },
+  { id: "meridian-filtering", title: "Meridian Filtering for Robust Signal Processing",
+    description: "Developed a robust signal filtering solution using the Meridian Filter for noisy environments.",
+    bullets: ["Designed a hybrid Meridian Filter combining Myriad and Median methods to handle heavy-tailed noise.", "Developed a filtering approach resilient to outliers for powerline communication and IoT sensor networks.", "Demonstrated improved performance over traditional filters in structured signal applications."],
+    technologies: ["Google Colab", "Python", "Jupyter Notebook"], categories: ["Signal Processing", "Python", "Data Analysis"], githubUrl: "", deploymentUrl: "", image: "", featured: false, visible: true, order: 8 }
+];
